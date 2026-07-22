@@ -2088,4 +2088,11 @@ footer .logo { margin-bottom: 12px; display: block; }
   .step-number { width: 44px; height: 44px; font-size: 1.2rem; }
   .install-compatible span { font-size: 0.75rem; padding: 8px 14px; }
   .support-grid { grid-template-columns: 1fr 1fr; }
+} 
+html { 
+  scroll-padding-top: 120px; 
+}
+
+section[id] { 
+  scroll-margin-top: 120px;                                                                            
 }
