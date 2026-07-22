@@ -1,0 +1,10 @@
+NeoPack Demo Content
+
+Agents:
+- Core Builder
+- Cloud Ops
+- Mobile Ship
+- AI Orchestrator
+- Security Guard
+
+Use this demo to preview the structure of the full packs.

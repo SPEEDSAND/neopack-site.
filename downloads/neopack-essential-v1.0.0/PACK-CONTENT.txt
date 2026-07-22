@@ -1,0 +1,6 @@
+NeoPack Essential Content
+
+- 54 agents
+- platform configs
+- basic docs
+- starter workflow

@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeoPack — Config AI Máxima</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>⚡</text></svg>">
+<!-- Analytics -->
+<script defer src="https://umami.neopack.app/script.js" data-website-id="neopack-prod"></script>
+</head>
+<body>
+<canvas id="matrix-canvas"></canvas>
+<div class="scanline"></div>
+<header>
+  <div class="container">
+    <div class="logo logo-neopack"><span class="logo-neo" data-text="NEO">NEO</span><span class="logo-pack" data-text="PACK">PACK</span></div>
+    <nav>
+      <a href="#features">Recursos</a>
+      <a href="#platforms">Plataformas</a>
+      <a href="#agents">Agentes</a>
+      <a href="#pricing">Planos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#install">Instalação</a>
+      <a href="https://wa.me/5527988971866" target="_blank" rel="noopener" style="color:var(--matrix-green);font-weight:700;">💬 (27) 98897-1866</a>
+    </nav>
+  </div>
+</header>
+<div class="content">
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="promo-banner">
+          <span class="promo-fire">🔥</span>
+          <span><strong>PROMOÇÃO INTERPRISE</strong> — De <s>R$247</s> por <strong class="promo-price">R$147</strong> (40% OFF). Oferta por tempo limitado!</span>
+          <br>
+          <span><strong>60% de economia em créditos</strong> — modelo gratuito como padrão, LSPs e formatters locais (custo zero), agentes usam grep/glob em vez de API para análise de código</span>
+        </div>
+        <h1>
+          <span class="green">ELEVE</span><br>
+          <span class="purple">SEU NÍVEL PARA</span><br>
+          <span class="green">SENIOR+</span> <span class="cyan glitch" data-text="TECH LEAD">TECH LEAD</span>
+        </h1>
+        <p class="hero-sub">
+          362 agents especialistas trabalhando com você. Frontend, backend, mobile, cloud, IA, segurança, IoT.
+          <strong style="color:var(--matrix-green);">Um dev mid-level entrega como senior. Um senior entrega como tech lead.</strong>
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">▸ ADQUIRIR</a>
+          <a href="#features" class="btn btn-outline">▸ EXPLORAR</a>
+        </div>
+        <div class="hero-callout red-glow">
+          ▸ ESTA PÁGINA FOI PRODUZIDA INTEIRAMENTE EM 1 HORA, UTILIZANDO O PACK <strong>INTERPRISE DO EXÉRCITO DE AGENTS</strong>
+        </div>
+        <div class="joker-whisper" title="🃏">"Why so serious?"</div>
+      </div>
+      <div class="hero-visual">
+        <div class="terminal">
+          <div class="terminal-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="terminal-body">
+            <span class="prompt">root@neo:~$</span> ./setup --all<br>
+            <span class="output">⚙ Inicializando agentes...</span><br>
+            <span class="output">✓ 362 agentes carregados</span><br>
+            <span class="output">✓ 8 MCP servers ativos</span><br>
+            <span class="output">✓ 7 LSPs configurados</span><br>
+            <span class="output">✓ 3 formatters prontos</span><br>
+            <span class="prompt">root@neo:~$</span> <span class="highlight">SISTEMA OPERACIONAL</span> 🃏<span class="cursor"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-title">
+      <h2>▸ <span class="yellow-glow">CAPACIDADES DE NOSSO EXÉRCITO DE AGENTS</span></h2>
+      <div class="line"></div>
+      <p>O PRO entrega 50% disso. O INTERPRISE entrega TUDO. Veja a diferenca.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <h3>FULLSTACK COMPLETO</h3>
+        <p><strong>Frontend:</strong> React, Next.js, Vue, Angular, Svelte, SolidJS, Tailwind, HTML/CSS/JS<br>
+        <strong>Backend:</strong> Node.js, Python, Go, Rust, Java, C#, PHP, Ruby, Elixir<br>
+        <strong>Mobile:</strong> React Native, Flutter, Swift, Kotlin, Expo<br>
+        <strong>Nível:</strong> Do protótipo ao deploy em produção — front + back + mobile com 1 setup</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">☁️</div>
+        <h3>CLOUD & DEVOPS TOTAL</h3>
+        <p><strong>Cloud:</strong> AWS (EC2, Lambda, S3), GCP (Cloud Run, GKE), Azure (AKS, Functions)<br>
+        <strong>Infra:</strong> Terraform, Pulumi, Kubernetes, Docker, Helm, Ansible<br>
+        <strong>CI/CD:</strong> GitHub Actions, Jenkins, GitLab CI, pipelines completos<br>
+        <strong>Nível:</strong> Infraestrutura como código, deploy automatizado, zero downtime</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🃏</div>
+        <h3>IA & DADOS</h3>
+        <p><strong>AI/ML:</strong> LLMs, RAG pipelines, NLP, fine-tuning, embeddings, agentes inteligentes<br>
+        <strong>Dados:</strong> SQL, NoSQL, data pipelines, ETL, streaming (Kafka), analise de dados<br>
+        <strong>Ferramentas:</strong> LangChain, CrewAI, Ollama, Whisper, Pandas, Spark<br>
+        <strong>Nível:</strong> De chatbots a sistemas multi-agente com RAG e reasoning</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔐</div>
+        <h3>SEGURANÇA & ARCHITECTURE</h3>
+        <p><strong>Security:</strong> Pentest, SAST, OWASP, compliance (GDPR/LGPD), audit, secrets detection<br>
+        <strong>Architecture:</strong> Microservices, DDD, event-driven, system design, clean arch<br>
+        <strong>Blockchain:</strong> Solidity, Smart Contracts, Web3, DeFi, NFTs<br>
+        <strong>Nível:</strong> Aplicacoes seguras por design, arquitetura escala enterprise</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>AUTOMAÇÃO & PERFORMANCE</h3>
+        <p><strong>Automação:</strong> Workflows multi-agente, pipelines CI/CD, n8n, scripts PowerShell/Linux<br>
+        <strong>Performance:</strong> Profiling, bundle optimization, caching, database tuning, N+1 queries<br>
+        <strong>Infra:</strong> Docker, K8s optimizados, monitoring (Prometheus/Grafana), SRE<br>
+        <strong>Nível:</strong> Pipelines automaticos, sistemas com alta performance e observabilidade</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <h3>IOT, GAMES & EMBARCADOS</h3>
+        <p><strong>IoT:</strong> ESP32, Arduino, MQTT, sensores, firmware, edge computing<br>
+        <strong>Games:</strong> Unity C#, Unreal C++, Godot GDScript, 2D/3D, shaders<br>
+        <strong>Embarcados:</strong> RTOS, C/C++, NVIDIA Jetson, GPU programming (CUDA)<br>
+        <strong>Nível:</strong> De sensores IoT a jogos AAA e sistemas embarcados com GPU</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="platforms" id="platforms">
+  <div class="container">
+    <div class="section-title">
+      <h2><span class="yellow-glow">▸ PLATAFORMAS</span></h2>
+      <div class="line"></div>
+      <p>Um pacote. Sete plataformas suportadas.</p>
+    </div>
+    <div class="platforms-grid">
+      <div class="platform-card opencode">
+        <div class="icon">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="opencodeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#00ff41;stop-opacity:0.2" />
+                <stop offset="100%" style="stop-color:#00ff41;stop-opacity:0.05" />
+              </linearGradient>
+              <filter id="opencodeGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="2" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <rect x="4" y="8" width="40" height="32" rx="6" fill="url(#opencodeGrad)" stroke="#00ff41" stroke-width="2" filter="url(#opencodeGlow)"/>
+            <line x1="4" y1="16" x2="44" y2="16" stroke="#00ff41" stroke-width="1" opacity="0.3"/>
+            <circle cx="12" cy="12" r="2" fill="#ff5f56"/>
+            <circle cx="20" cy="12" r="2" fill="#ffbd2e"/>
+            <circle cx="28" cy="12" r="2" fill="#27c93f"/>
+            <text x="14" y="34" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#00ff41" filter="url(#opencodeGlow)">&gt;_</text>
+          </svg>
+        </div>
+        <h4>OPENCODE</h4>
+        <p>CLI + Desktop nativo. Setup completo com todos agentes, MCPs e plugins.</p>
+      </div>
+      <div class="platform-card vscode">
+        <div class="icon">🔍·</div>
+        <h4>VS CODE + CONTINUE</h4>
+        <p>Extensão open-source. MCPs e LSPs configurados para AI coding gratuito.</p>
+      </div>
+      <div class="platform-card copilot">
+        <div class="icon">🤖</div>
+        <h4>VS CODE + COPILOT</h4>
+        <p>GitHub Copilot com autocomplete inline + chat + infraestrutura completa.</p>
+      </div>
+      <div class="platform-card cursor">
+        <div class="icon">▶</div>
+        <h4>CURSOR</h4>
+        <p>Editor AI-native. Regras, MCPs e prompts dos agentes pré-configurados.</p>
+      </div>
+      <div class="platform-card claude">
+        <div class="icon">🧠</div>
+        <h4>CLAUDE DESKTOP</h4>
+        <p>App Anthropic com todos MCPs ativados via claude_desktop_config.json.</p>
+      </div>
+      <div class="platform-card windsurf">
+        <div class="icon">🌊</div>
+        <h4>WINDSURF</h4>
+        <p>IDE Codeium com MCPs, regras e infraestrutura de LSPs.</p>
+      </div>
+      <div class="platform-card mcp">
+        <div class="icon">🔍®</div>
+        <h4>GENERIC MCP</h4>
+        <p>Para qualquer ferramenta MCP-compatível. Gera config universal.</p>
+      </div>
+      <div class="platform-card all">
+        <div class="icon">🌟</div>
+        <h4>TODAS + SUPORTE</h4>
+        <p>Setup personalizado + suporte para integrar em qualquer ambiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="joker-divider">
+  <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+    <circle class="eye-left" cx="35" cy="12" r="3"/>
+    <circle class="eye-right" cx="85" cy="12" r="3"/>
+    <path class="smile-path" d="M 20 15 Q 60 55 100 15"/>
+  </svg>
+</div>
+<section class="agents-hub" id="agents">
+  <div class="container">
+    <div class="section-title">
+      <h2>▸ <span class="yellow-glow">AGENTS EM MODO ATIVO</span></h2>
+      <div class="line"></div>
+      <p>Os packs viram fluxo real quando os agents entram em execução.</p>
+    </div>
+    <div class="agents-grid">
+      <div class="agents-card modules-card">
+        <h3>MÓDULOS ATIVOS</h3>
+        <div class="agents-status-list">
+          <div class="agents-status-item">
+            <div class="agents-status-head">
+              <span>Core Builder</span>
+              <span class="status-live">ATIVO</span>
+            </div>
+            <div class="agents-status-bar"><span style="width:96%"></span></div>
+          </div>
+          <div class="agents-status-item">
+            <div class="agents-status-head">
+              <span>Cloud Ops</span>
+              <span class="status-live">ATIVO</span>
+            </div>
+            <div class="agents-status-bar"><span style="width:91%"></span></div>
+          </div>
+          <div class="agents-status-item">
+            <div class="agents-status-head">
+              <span>Mobile Ship</span>
+              <span class="status-live">ATIVO</span>
+            </div>
+            <div class="agents-status-bar"><span style="width:88%"></span></div>
+          </div>
+          <div class="agents-status-item">
+            <div class="agents-status-head">
+              <span>AI Orchestrator</span>
+              <span class="status-live">ATIVO</span>
+            </div>
+            <div class="agents-status-bar"><span style="width:98%"></span></div>
+          </div>
+          <div class="agents-status-item">
+            <div class="agents-status-head">
+              <span>Security Guard</span>
+              <span class="status-live">ATIVO</span>
+            </div>
+            <div class="agents-status-bar"><span style="width:93%"></span></div>
+          </div>
+        </div>
+        <div class="agents-mini-stats">
+          <span>362 agentes</span>
+          <span>8 MCP</span>
+          <span>7 LSP</span>
+          <span>3 formatters</span>
+        </div>
+      </div>
+      <div class="agents-card packs-card">
+        <h3>PACKS POR CASO DE USO</h3>
+        <div class="pack-use-list">
+          <div class="pack-use-item essential">
+            <div class="pack-use-head"><span>ESSENTIAL</span><strong>Kickstart rápido</strong></div>
+            <p>Setup base, automação essencial e primeiro deploy sem travar o time.</p>
+          </div>
+          <div class="pack-use-item pro">
+            <div class="pack-use-head"><span>PRO</span><strong>Entrega completa</strong></div>
+            <p>Fullstack, revisão, testes e entrega contínua para squads menores.</p>
+          </div>
+          <div class="pack-use-item interprise">
+            <div class="pack-use-head"><span>INTERPRISE</span><strong>Orquestração total</strong></div>
+            <p>Quando o projeto precisa de todos os agents trabalhando ao mesmo tempo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="agents-card use-panel-card">
+        <div class="use-panel-top">
+          <span class="use-panel-kicker">USAR AGENTS</span>
+          <h3>Rode o pack como um sistema vivo.</h3>
+        </div>
+        <div class="use-panel-terminal">
+          <div class="terminal-line"><span class="prompt">neo@pack:~$</span> run --pack interprise --task launch</div>
+          <div class="terminal-line success">✓ Selecionando agents por especialidade</div>
+          <div class="terminal-line success">✓ Ativando MCPs, LSPs e automações</div>
+          <div class="terminal-line success">✓ Projeto pronto para build, review e deploy</div>
+        </div>
+        <div class="use-panel-pills">
+          <span>OpenCode</span>
+          <span>Cursor</span>
+          <span>Claude</span>
+          <span>Windsurf</span>
+          <span>MCP</span>
+        </div>
+        <div class="use-panel-actions">
+          <a href="#pricing" class="btn btn-primary">▸ ESCOLHER PACK</a>
+          <a href="https://wa.me/5527988971866" target="_blank" rel="noopener" class="btn btn-outline">▸ FALAR COM O TIME</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="compatibility">
+  <div class="container">
+    <div class="compatibility-box">
+      <span class="compatibility-icon">🔔</span>
+      <div class="compatibility-content">
+        <h4>COMPATIBILIDADE TOTAL PRESERVADA</h4>
+        <p><strong>OpenCode</strong>, <strong>VS Code + Continue</strong>, <strong>Cursor</strong>, <strong>Claude Desktop</strong>, <strong>Windsurf</strong> e <strong>qualquer cliente MCP</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="auditor-section">
+  <div class="container">
+    <div class="auditor-box">
+      <div class="auditor-header">
+        <span class="auditor-icon">🔍</span>
+        <h3>CONVERTER AUDITOR</h3>
+        <span class="auditor-badge">EXCLUSIVO INTERPRISE</span>
+      </div>
+      <p class="auditor-subtitle">Verificação contínua de compatibilidade</p>
+      <div class="auditor-divider"></div>
+      <div class="auditor-features">
+        <div class="auditor-feature">
+          <span class="check">✓</span>
+          <span>Auditoria automática de todos os agents</span>
+        </div>
+        <div class="auditor-feature">
+          <span class="check">✓</span>
+          <span>Detecção de agents não convertidos</span>
+        </div>
+        <div class="auditor-feature">
+          <span class="check">✓</span>
+          <span>Relatórios de cobertura por plataforma</span>
+        </div>
+        <div class="auditor-feature">
+          <span class="check">✓</span>
+          <span>Correção automática com 1 comando</span>
+        </div>
+      </div>
+      <div class="auditor-platforms">
+        <span class="platform-tag">Cursor</span>
+        <span class="platform-tag">VS Code</span>
+        <span class="platform-tag">Windsurf</span>
+        <span class="platform-tag">Claude</span>
+        <span class="platform-tag">MCP</span>
+      </div>
+      <p class="auditor-tagline">
+        <strong>Garante que todos os 362 agents funcionem perfeitamente em todas as plataformas.</strong>
+      </p>
+    </div>
+  </div>
+</section>
+<section class="excellence">
+  <div class="container">
+    <div class="excellence-box">
+      <div class="excellence-badge gold-stars">★ ★ ★ ★ ★</div>
+      <h2><span class="yellow-glow">SEU TRABALHO NÍVEL 5 ESTRELAS</span></h2>
+      <p class="excellence-intro">
+        Os packs <strong>Essential</strong>, <strong>Pro</strong> e <strong>Interprise</strong> foram elaborados através da dedicação em <strong>milhares de horas de pesquisas e desenvolvimento</strong> em projetos <strong>full tracking de altíssimo grau de complexidade</strong>, que garantiram a experiência e capacitação nos processos mais importantes do desenvolvimento de projetos incríveis.
+      </p>
+      <div class="excellence-divider"></div>
+      <div class="excellence-grid">
+        <div class="excellence-item">
+          <span class="excellence-icon">⚡</span>
+          <h4>ECONOMIA DE DADOS</h4>
+          <p>Agents programados a priorizar provedores <strong>gratuitos</strong>, com execuções <strong>velozes</strong>. Performance máxima sem custos desnecessários.</p>
+        </div>
+        <div class="excellence-item">
+          <span class="excellence-icon">🤖</span>
+          <h4><span class="cyan">EXÉRCITO DE AGENTS</span></h4>
+          <p>Um perfeito <strong>EXÉRCITO</strong> de agentes especialistas com <strong>skills incríveis</strong> automatizando <strong>100% das tarefas</strong>. Cada agente é uma máquina de entrega.</p>
+        </div>
+        <div class="excellence-item">
+          <span class="excellence-icon">🎯</span>
+          <h4>+ DE 300 CIRÚRGICOS</h4>
+          <p>São <strong>362 agents cirurgicamente selecionados</strong>. Agents desenvolvidos para obter a <strong>perfeição nos resultados</strong>. Nada é deixado ao acaso.</p>
+        </div>
+        <div class="excellence-item">
+          <span class="excellence-icon">🏠</span>
+          <h4>EQUIPE EXPERT TOTAL</h4>
+          <p>Criados para serem mais que um exército completo — uma incrível <strong>equipe especialista</strong> atualizada em desenvolvimento e execução de <strong>todos os níveis de projetos</strong>.</p>
+        </div>
+      </div>
+      <div class="excellence-tagline">
+        <span class="green">SENIOR+ TECH LEAD</span> — <span class="purple-wing">O CÉU É O LIMITE</span>
+      </div>
+      <div class="excellence-badge bottom gold-stars">★ ★ ★ ★ ★</div>
+    </div>
+  </div>
+</section>
+<div class="joker-divider">
+  <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+    <circle class="eye-left" cx="35" cy="12" r="3"/>
+    <circle class="eye-right" cx="85" cy="12" r="3"/>
+    <path class="smile-path" d="M 20 15 Q 60 55 100 15"/>
+  </svg>
+</div>
+<section class="comparison">
+  <div class="container">
+    <div class="section-title">
+      <h2>▸ <span class="yellow-glow">ANTES VS DEPOIS</span></h2>
+      <div class="line"></div>
+      <p>O que muda quando você usa o NeoPack</p>
+    </div>
+    <div class="comparison-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+      <div class="col-box without">
+        <h3 style="font-size:0.8rem;">😰 DEV SEM NEOPACK</h3>
+        <div style="background:rgba(255,50,50,0.1);border:1px solid rgba(255,50,50,0.3);border-radius:4px;padding:6px;margin:0 0 16px 0;text-align:center;font-size:0.7rem;">
+          <strong style="color:#ff4646;">0%</strong> <span style="color:var(--text);">— sem agents</span>
+        </div>
+        <ul>
+          <li>Configura cada ferramenta manualmente</li>
+          <li>Sem especialistas, pesquisa tudo no Google</li>
+          <li>Erros de seguranca passam despercebidos</li>
+          <li>Deploy manual e arriscado</li>
+          <li>Zero automacao</li>
+          <li><strong>Nivel: Junior / Mid</strong></li>
+        </ul>
+      </div>
+      <div class="col-box without" style="border-color:rgba(255,215,0,0.3);">
+        <h3 style="color:#ffd700;font-size:0.8rem;">⚠️ DEV COM PRO (STANDARD)</h3>
+        <div style="background:rgba(255,215,0,0.1);border:1px solid rgba(255,215,0,0.3);border-radius:4px;padding:6px;margin:0 0 16px 0;text-align:center;font-size:0.7rem;">
+          <strong style="color:#ffd700;">50%</strong> <span style="color:var(--text);">da capacidade do INTERPRISE</span>
+        </div>
+        <ul>
+          <li><strong style="color:var(--matrix-green);">✓ Agents nivel STANDARD</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Web, mobile, backend tradicionais</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Setup automatizado basico</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Code review e testes simples</strong></li>
+          <li><strong style="color:#888;">✗ Agents nivel EXPERT</strong></li>
+          <li><strong style="color:#888;">✗ Cloud & DevOps avancado</strong></li>
+          <li><strong style="color:#888;">✗ IA/ML, LLMs, RAG</strong></li>
+          <li><strong style="color:#888;">✗ IoT, Games, Blockchain</strong></li>
+          <li><strong style="color:#888;">✗ Workflow automation</strong></li>
+          <li><strong>Nivel: Mid / Pleno</strong></li>
+        </ul>
+      </div>
+      <div class="col-box with">
+        <h3 style="font-size:0.8rem;">🃏 DEV COM INTERPRISE (EXPERT)</h3>
+        <div style="background:rgba(0,255,65,0.1);border:1px solid rgba(0,255,65,0.3);border-radius:4px;padding:6px;margin:0 0 16px 0;text-align:center;font-size:0.7rem;">
+          <strong style="color:var(--matrix-green);">100%</strong> <span style="color:var(--text);">da capacidade total</span>
+        </div>
+        <ul>
+          <li><strong>Agentes nivel EXPERT — alta performance</strong></li>
+          <li>Cloud, DevOps, K8s, Terraform, AWS/GCP/Azure</li>
+          <li>IA/ML, LLMs, RAG, NLP, fine-tuning</li>
+          <li>IoT, Games, Blockchain, Web3, Embarcados</li>
+          <li>Workflow automation multi-agente</li>
+          <li>Seguranca proativa: pentest, compliance</li>
+          <li>Performance tuning, SRE, observabilidade</li>
+          <li>Sistema de licenciamento proprio</li>
+          <li><strong>Nivel: Senior+ / Tech Lead</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:30px;text-align:center;padding:24px;background:rgba(0,255,65,0.05);border:1px solid rgba(0,255,65,0.2);border-radius:8px;">
+      <p style="font-size:0.9rem;color:var(--text);">
+        <strong style="color:var(--matrix-green);">PRO = agents STANDARD (50% de capacidade) — R$77.</strong><br>
+        <strong style="color:#ff3366;">INTERPRISE = agents EXPERT (100% de capacidade) — R$147.</strong><br>
+        O PRO entrega metade. O INTERPRISE entrega o <strong>DOBRO</strong> de capacidade. Pague 2x mais e receba 100% a mais de entrega.
+      </p>
+    </div>
+  </div>
+</section>
+<div class="joker-divider">
+  <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+    <circle class="eye-left" cx="35" cy="12" r="3"/>
+    <circle class="eye-right" cx="85" cy="12" r="3"/>
+    <path class="smile-path" d="M 20 15 Q 60 55 100 15"/>
+  </svg>
+</div>
+<section class="pricing" id="pricing">
+  <div class="container">
+      <div class="section-title">
+        <h2>▸ <span class="yellow-glow">PLANOS</span></h2>
+        <div class="lifelong-note yellow-glow">▸ TODOS OS PLANOS SÃO VITALÍCIOS</div>
+        <div class="line"></div>
+        <p>Quanto mais agents, maior sua capacidade de entrega</p>
+      </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3 style="color:var(--neon-purple);">🎁 DEMO</h3>
+        <div class="sub" style="color:var(--neon-purple);">Experimente grátis</div>
+        <div class="price" style="color:var(--neon-purple);">GRÁTIS</div>
+        <div class="period" style="color:var(--neon-purple);">Teste a instalação</div>
+        <div class="pricing-details">
+        <div style="background:rgba(176,0,255,0.1);border:1px solid rgba(176,0,255,0.3);border-radius:4px;padding:8px;margin:12px 0;font-size:0.75rem;">
+          <strong style="color:var(--neon-purple);">5%</strong> <span style="color:var(--text);">da capacidade total</span>
+          <div style="margin-top:4px;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden;">
+            <div style="width:5%;height:100%;background:var(--neon-purple);border-radius:3px;"></div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>5 agents</strong> — download gratuito</li>
+          <li><strong style="color:var(--neon-purple);">✓ code-reviewer</strong></li>
+          <li><strong style="color:var(--neon-purple);">✓ docs-writer</strong></li>
+          <li><strong style="color:var(--neon-purple);">✓ test-generator</strong></li>
+          <li>Experiência de instalação</li>
+          <li>Setup manual guiado</li>
+        </ul>
+        <a href="downloads/neopack-demo-v1.0.0.zip" class="btn btn-outline" style="width:100%;justify-content:center;border-color:var(--neon-purple);color:var(--neon-purple);" download>▸ BAIXAR PACK GRÁTIS</a>
+        </div>
+      </div>
+      <div class="pricing-card">
+        <h3>ESSENTIAL</h3>
+        <div class="sub" style="color:var(--matrix-green);">Descubra o NeoPack</div>
+        <div class="price" style="color:var(--matrix-green);">R$17</div>
+        <div class="period" style="color:var(--matrix-green);">Única parcela</div>
+        <div class="pricing-details">
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:4px;padding:8px;margin:12px 0;font-size:0.75rem;">
+          <strong style="color:#ff4646;">20%</strong> <span style="color:var(--text);">da capacidade total</span>
+          <div style="margin-top:4px;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden;">
+            <div style="width:20%;height:100%;background:#ff4646;border-radius:3px;box-shadow:0 0 10px rgba(255,70,70,0.6);"></div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>54 agents</strong> — nível básico</li>
+          <li><strong style="color:var(--matrix-green);">✓ Todas as plataformas</strong></li>
+          <li>Configs OpenCode, Cursor, VS Code, Windsurf</li>
+          <li>Documentação</li>
+          <li>Setup manual</li>
+          <li>Sem suporte</li>
+        </ul>
+        <a href="https://buy.stripe.com/000_ESSENTIAL" class="btn btn-outline" style="width:100%;justify-content:center;" target="_blank" rel="noopener">▸ ADQUIRIR ESSENTIAL</a>
+        </div>
+      </div>
+      <div class="pricing-card">
+        <h3 style="color:#ffd700;">PRO</h3>
+        <div class="sub" style="color:#ffd700;">Dev pleno</div>
+        <div class="price" style="color:#ffd700;">R$77</div>
+        <div class="period" style="color:#ffd700;">Única parcela</div>
+        <div class="pricing-details">
+        <div style="background:rgba(255,255,0,0.1);border:1px solid rgba(255,255,0,0.3);border-radius:4px;padding:8px;margin:12px 0;font-size:0.75rem;">
+          <strong style="color:#ffd700;">50%</strong> <span style="color:var(--text);">da capacidade do INTERPRISE</span>
+          <div style="margin-top:4px;height:6px;background:rgba(255,255,255,0.1);border-radius:3px;overflow:hidden;">
+            <div style="width:50%;height:100%;background:#ffd700;border-radius:3px;"></div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>125 agents</strong> — nível <strong style="color:#ffd700;">STANDARD</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Web, mobile e backend tradicionais</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ MCPs e LSPs pré-configurados</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Setup automatizado</strong></li>
+          <li><strong style="color:#888;">✗ Agents nível EXPERT</strong></li>
+          <li><strong style="color:#888;">✗ Cloud & DevOps</strong></li>
+          <li><strong style="color:#888;">✗ IA/ML, LLMs, RAG</strong></li>
+          <li><strong style="color:#888;">✗ IoT, Games, Blockchain</strong></li>
+          <li><strong style="color:#888;">✗ Workflow automation</strong></li>
+          <li><strong style="color:#888;">✗ Licenciamento próprio</strong></li>
+          <li><strong style="color:#888;">✗ Suporte VIP</strong></li>
+          <li>Suporte e-mail 15 dias</li>
+          <li>Atualizações por 6 meses</li>
+        </ul>
+        <div style="margin-top:16px;padding:12px;background:rgba(255,215,0,0.05);border-radius:4px;font-size:0.75rem;color:var(--text);text-align:center;">
+          ⚠️ <strong style="color:#ffd700;">50% da capacidade.</strong> Para projetos web/mobile simples. Para capacidade total, escolha INTERPRISE.
+        </div>
+        <a href="https://buy.stripe.com/000_PRO" class="btn btn-outline" style="width:100%;justify-content:center;" target="_blank" rel="noopener">▸ ADQUIRIR PRO</a>
+        </div>
+      </div>
+      <div class="pricing-card featured">
+        <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#ff3366;color:#fff;padding:4px 16px;font-size:0.7rem;font-weight:700;border-radius:4px;font-family:'Orbitron',monospace;z-index:2;">🔥 PROMOÇÃO</div>
+        <h3 style="color:#ff4646;">🃏 INTERPRISE</h3>
+        <div class="sub" style="color:#ff4646;">Senior+ Tech Lead</div>
+        <div style="font-size:1rem;color:#ff8a8a;text-decoration:line-through;margin-bottom:0;">R$247</div>
+        <div class="price" style="color:#ff3366;">R$147</div>
+        <div class="period" style="color:#ff4646;">Única parcela - <strong style="color:#ff3366;">40% OFF</strong></div>
+        <div class="pricing-details">
+        <div style="background:rgba(0,255,65,0.1);border:1px solid rgba(0,255,65,0.3);border-radius:4px;padding:8px;margin:12px 0;font-size:0.75rem;">
+          <strong style="color:var(--matrix-green);">100%</strong> <span style="color:var(--text);">da capacidade total</span>
+          <div class="energy-bar-container">
+            <div class="energy-bar"></div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>362 agents — todos inclusos</strong></li>
+          <li><strong>50+ skills premium exclusivas</strong></li>
+          <li>Tudo do PRO + toda área avançada</li>
+          <li><strong style="color:var(--matrix-green);">✓ Cloud & DevOps (AWS, Azure, GCP, K8s)</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ IoT, Games, Embarcados, GPU</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ IA/ML, LLMs, RAG, NLP</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Blockchain, Web3, Smart Contracts</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Workflow automation multi-agente</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ Sistema de licenciamento próprio</strong></li>
+          <li><strong style="color:var(--neon-purple);">✓ 🔍 Converter Auditor — compatibilidade garantida</strong></li>
+          <li><strong style="color:#ff3366;">✓ 🛡️ Precision Guardian — zero erros permitidos</strong></li>
+          <li><strong style="color:var(--matrix-green);">✓ ⚡ Site Optimizer — código limpo automático</strong></li>
+          <li>Setup personalizado 1 clique</li>
+          <li>Suporte VIP dedicado 24/7</li>
+          <li><strong>Atualizações vitalícias</strong></li>
+          <li>Licença vitalícia transferível</li>
+        </ul>
+        <a href="https://buy.stripe.com/000_INTERPRISE" class="btn btn-primary" style="width:100%;justify-content:center;" target="_blank" rel="noopener">▸ ADQUIRIR INTERPRISE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-title">
+      <h2>▸ <span class="yellow-glow">FAQ</span></h2>
+      <div class="line"></div>
+      <p>Perguntas frequentes</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item active">
+        <button class="faq-question">
+          Qual a diferença entre PRO (STANDARD) e INTERPRISE (EXPERT)?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <strong>PRO (R$77):</strong> 50% de capacidade. Agents nível STANDARD para web, mobile e backend tradicionais. Entrega metade do que o INTERPRISE entrega.<br><br>
+          <strong>INTERPRISE (R$147):</strong> 100% de capacidade. Agents nível EXPERT para TODAS as áreas: cloud, IA/ML, IoT, blockchain, games, GPU, workflow automation, licenciamento próprio, suporte VIP. Entrega o DOBRO — e faz o que o PRO não consegue.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          O que vem no pack INTERPRISE?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          362 agents especializados, 51 skills premium, sistema de licenciamento exclusivo, workflow automation, deploy automático, scripts de setup, documentação completa e suporte VIP. O pacote mais completo do mercado.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Quais tipos de agents estão inclusos?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          362 agents cobrindo: desenvolvimento web, mobile, backend, DevOps, cloud, segurança, dados, IA/ML, IoT, blockchain, jogos, automação, SEO, performance, design, arquitetura, banco de dados, testes, deploy e muito mais. Cada agente é especialista em sua área.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Qual nível de desenvolvimento posso atingir?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <strong>Senior+ Tech Lead.</strong> Com 250 especialistas trabalhando com você, um dev mid-level entrega como senior. Um senior entrega como tech lead. Um tech lead entrega como um time inteiro. Frontend, backend, mobile, cloud, IA, segurança, performance — tudo no mesmo ecossistema com qualidade enterprise.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Consigo criar um projeto completo do zero?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Sim. Do protótipo ao deploy em produção. Os agents cobrem: arquitetura → setup → frontend → backend → database → API → testes → deploy → monitoramento. Cada etapa tem especialistas dedicados. Um projeto que levaria 3 meses sai em semanas.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Consigo montar um app e colocar na Play Store?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <strong>Sim!</strong> Stack completa: React Native + Expo, Flutter ou Kotlin nativo. Agents especializados: <strong>app-dev-react-native</strong>, <strong>app-dev-flutter</strong>, <strong>app-dev-android</strong>, <strong>app-dev-store-deploy</strong> (keystore, assinatura APK/AAB, Play Console), <strong>app-dev-api-integration</strong> (backend + API), <strong>app-dev-testing</strong> (testes E2E), <strong>app-dev-ui-ux</strong> (Material Design 3). Do design à publicação na loja.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          E para projetos complexos (IA, IoT, blockchain)?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Área com agents especializados: <strong>IA/ML</strong> (LLMs, RAG, NLP, fine-tuning, embeddings), <strong>IoT</strong> (ESP32, MQTT, firmware, edge), <strong>Blockchain</strong> (Solidity, Web3, DeFi, smart contracts), <strong>Games</strong> (Unity, Unreal, Godot), <strong>Embarcados</strong> (CUDA, Jetson, RTOS). O INTERPRISE não limita seu escopo.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Como funciona a automação de workflows?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          O <strong>workflow-automator</strong> orquestra múltiplos agents em pipelines automatizados. Exemplos: Deploy Pipeline (build → test → deploy → notify), Onboarding Pipeline (checkout → license → setup → email), Analytics Pipeline (coleta → processa → report → send).
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          O que é o sistema de licenciamento INTERPRISE?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Sistema proprietário que gera chaves únicas por compra. A licença é validada online/offline, vinculada ao hardware, com controle de expiração e ativação segura. Inclui updates vitalícios e suporte prioritário.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Quanto tempo dura a licença INTERPRISE?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          <strong>Vitalícia!</strong> Sua licença INTERPRISE não expira. Você recebe todas as atualizações de agents, skills e ferramentas vitaliciamente. Sem mensalidades, sem renovações.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container">
+    <div class="cta-box">
+      <h2><span class="fire-real">🔥</span> <span class="yellow-glow">PROMOÇÃO POR TEMPO LIMITADO</span> <span class="fire-real">🔥</span></h2>
+      <p>362 agents. Nível Senior+ Tech Lead. Licença vitalícia. De <s style="color:#888;">R$247</s> <strong style="color:#ff3366;font-size:1.5rem;">R$147</strong> — 40% OFF!</p>
+        <a href="https://buy.stripe.com/000_INTERPRISE" class="btn btn-primary" style="animation:pulse 2s infinite;" target="_blank" rel="noopener">▸ GARANTIR PROMOÇÃO</a>
+    </div>
+  </div>
+</section>
+<section class="install" id="install">
+  <div class="container">
+    <div class="section-title">
+      <h2>▸ <span class="yellow-glow">COMO INSTALAR APÓS A COMPRA</span></h2>
+      <div class="line"></div>
+      <p>Funciona em <strong>Windows, Linux e macOS</strong> — 3 passos simples</p>
+    </div>
+    <div class="install-compatible">
+      <span>🚪 Windows</span>
+      <span>🐧 Linux</span>
+      <span>🍎 macOS</span>
+      <span>💻 Qualquer computador</span>
+    </div>
+    <div class="platform-support">
+      <h3 style="text-align:center;font-family:'Orbitron',monospace;color:var(--matrix-green);margin-bottom:24px;">▸ 100% FUNCIONAL EM TODAS AS FERRAMENTAS</h3>
+      <div class="support-grid">
+        <div class="support-card">
+          <div class="support-icon">💳</div>
+          <h4>OPENCODE</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>Agents nativos + MCP + skills. Experiência completa.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">▼</div>
+          <h4>VS CODE</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>MCP Bridge + Continue + slash commands. Todos agents disponíveis.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">◆</div>
+          <h4>CURSOR</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>MCP Bridge + Rules. Agents completos via bridge.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">⬡</div>
+          <h4>CLAUDE DESKTOP</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>MCP Bridge nativo. Todos os agents como ferramentas.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">◇</div>
+          <h4>WINDSURF</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>MCP Bridge + regras. Agents completos.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">⊞</div>
+          <h4>QUALQUER MCP</h4>
+          <div class="support-status full">✅ 100%</div>
+          <p>Qualquer ferramenta compatível com MCP. Bridge universal.</p>
+        </div>
+      </div>
+    </div>
+    <div class="install-steps">
+      <div class="install-step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>BAIXE O PACOTE</h3>
+          <p>Após a compra, você receberá um e-mail com o link para download do pack contratado.</p>
+          <div class="step-detail">
+            <strong>Você receberá:</strong>
+            <ul>
+              <li>📦 Pacote ZIP com todos os agents e configurações</li>
+              <li>🔘 Chave de licença única (válida para 1 computador)</li>
+              <li>📄 Guia de instalação em PDF</li>
+              <li>📧 E-mail de confirmação com instruções</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="install-step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>EXTRAIA E EXECUTE O SETUP</h3>
+          <p>Extraia o conteúdo do ZIP e execute o script de instalação automática.</p>
+          <div class="step-detail">
+            <strong>Windows (PowerShell):</strong>
+            <div class="code-block">
+              <code>Expand-Archive .\neopack-pro-v1.0.zip -DestPath C:\NeoPack<br>cd C:\NeoPack<br>.\setup-universal.ps1</code>
+            </div>
+            <strong>Linux / macOS (Bash):</strong>
+            <div class="code-block">
+              <code>unzip neopack-pro-v1.0.zip -d ~/NeoPack<br>cd ~/NeoPack<br>chmod +x setup-universal.sh && ./setup-universal.sh</code>
+            </div>
+            <p style="margin-top:8px;color:var(--text);font-size:0.8rem;">O script detecta automaticamente quais ferramentas você tem instaladas (VS Code, Cursor, Claude Desktop, Windsurf) e configura o <strong>NeoPack MCP Bridge</strong> em todas elas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="install-step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>PRONTO! 100% FUNCIONAL</h3>
+          <p>Seu NeoPack está instalado e funcionando em <strong>TODAS as ferramentas</strong> que você usa — <strong>OpenCode</strong> (agents nativos), <strong>VS Code + Continue</strong> (comando <code style="background:rgba(0,255,65,0.1);padding:2px 6px;border-radius:3px;font-size:0.75rem;">@neo</code>), <strong>Cursor</strong> (MCP Bridge), <strong>Claude Desktop</strong> (agents automáticos), <strong>Windsurf</strong> (MCP + regras) e <strong>qualquer cliente MCP</strong> (bridge universal).</p>
+          <div class="step-detail">
+            <strong>O que foi configurado em cada ferramenta:</strong>
+            <ul>
+              <li>✅ <strong>OpenCode</strong> — 362 agents nativos registrados + 51 skills + scripts</li>
+              <li>✅ <strong>VS Code + Continue</strong> — MCP Bridge ativo. Use <code style="background:rgba(0,255,65,0.1);padding:2px 6px;border-radius:3px;font-size:0.75rem;">@neo</code> para chamar qualquer agente</li>
+              <li>✅ <strong>Cursor</strong> — MCP Bridge conectado. Agents disponíveis como ferramentas MCP</li>
+              <li>✅ <strong>Claude Desktop</strong> — MCP Bridge configurado. Agents aparecem automaticamente</li>
+              <li>✅ <strong>Windsurf</strong> — MCP Bridge + regras. Agents completos</li>
+              <li>✅ <strong>Qualquer cliente MCP</strong> — Basta conectar no bridge. Todos os 362 agents disponíveis</li>
+              <li>✅ Sistema de licenciamento ativado em todas as plataformas</li>
+            </ul>
+            <p style="margin-top:12px;color:var(--matrix-green);font-size:0.85rem;">
+              ➜ <strong>OpenCode:</strong> <code style="background:rgba(0,255,65,0.1);padding:4px 8px;border-radius:4px;">opencode --list</code>
+              ➜ <strong>VS Code/Cursor:</strong> O MCP Bridge já está ativo. Use <code style="background:rgba(0,255,65,0.1);padding:4px 8px;border-radius:4px;">@neo</code> para chamar agents.
+              ➜ <strong>Claude Desktop:</strong> Os agents aparecem como ferramentas disponíveis automaticamente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="install-notes">
+      <div class="install-note">
+        <span class="install-note-icon">💡</span>
+        <div>
+          <strong>Dúvidas?</strong> Nosso suporte VIP está disponível 24/7 para ajudar na instalação.
+          <a href="https://wa.me/5527988971866" target="_blank" rel="noopener" style="color:var(--matrix-green);">💬 Fale conosco</a>
+        </div>
+      </div>
+      <div class="install-note">
+        <span class="install-note-icon">🔙</span>
+        <div>
+          <strong>Licença vitalícia</strong> — Sua chave é válida para sempre. Pode reinstalar quando precisar.
+        </div>
+      </div>
+      <div class="install-note">
+        <span class="install-note-icon">🌐</span>
+        <div>
+          <strong>Multi-plataforma</strong> — Funciona em Windows, Linux e macOS. Seus agents acompanham você.
+        </div>
+      </div>
+      <div class="install-note">
+        <span class="install-note-icon">🔒</span>
+        <div>
+          <strong>MCP Bridge Universal</strong> — Um servidor local que expõe os 362 agents como ferramentas MCP. VS Code, Cursor, Claude Desktop e Windsurf acessam todos os agents em 100%.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="logo logo-neopack"><span class="logo-neo" data-text="NEO">NEO</span><span class="logo-pack" data-text="PACK">PACK</span></div>
+    <p>© 2026 NeoPack. 362 agents. Máximo desempenho.</p>
+    <p style="margin-top:8px;font-size:0.7rem;color:rgba(255,255,255,0.2);">INTERPRISE — Licença vitalícia. Consulte LICENSE.txt para termos de uso.</p>
+  </div>
+</footer>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

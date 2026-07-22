@@ -1,0 +1,15 @@
+{
+  "name": "NeoPack Demo Pack",
+  "version": "1.0.0",
+  "type": "demo",
+  "install": {
+    "windows": "install.bat",
+    "powershell": "install.ps1"
+  },
+  "contents": [
+    "README.txt",
+    "PACK-CONTENT.txt",
+    "install.ps1",
+    "install.bat"
+  ]
+}

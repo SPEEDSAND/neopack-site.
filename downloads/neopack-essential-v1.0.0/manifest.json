@@ -1,0 +1,9 @@
+{
+  "name": "NeoPack Essential",
+  "version": "1.0.0",
+  "tier": "essential",
+  "install": {
+    "windows": "install.bat",
+    "powershell": "install.ps1"
+  }
+}

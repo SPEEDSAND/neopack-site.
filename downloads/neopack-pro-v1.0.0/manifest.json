@@ -1,0 +1,9 @@
+{
+  "name": "NeoPack Pro",
+  "version": "1.0.0",
+  "tier": "pro",
+  "install": {
+    "windows": "install.bat",
+    "powershell": "install.ps1"
+  }
+}
